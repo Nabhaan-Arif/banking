@@ -1,0 +1,13 @@
+- Depositing and withdrawing any money makes permanent changes (i.e. if someone deposits/withdraws money and then closes the program, your new balance will be saved and will be used the next time you run the program).
+
+- Changed the bank_details_editor file so as to make sure that the same name isn't entered twice as different people.
+
+- User can type "cancel" at anytime while running the bank to cancel transaction.
+
+- Added a timer of 5 seconds(adjustable) to retype the username/password if typed incorrectly in the ADMIN ONLY file.
+
+- Fixed problems when entering more than 10 people's (double digits) information. You can now type upto 9999 people.
+
+- The name being entered into the database in the ADMIN ONLY file can now only be letters(from a to z). Numbers and special characters are not allowed.
+
+- While removing someones name and details from the database in the ADMIN ONLY file, you can now type their name, number, or "person" along with their number.

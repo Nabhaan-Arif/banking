@@ -1,0 +1,7 @@
+John has withdrawn 100 amount. Their balance is 9900. [ 30/10/2023  ;  20:32:25 ]
+John has deposited 2000 amount. Their balance is 11900. [ 30/10/2023  ;  20:33:51 ]
+Mark has deposited 400 amount. Their balance is 10400. [ 30/10/2023  ;  20:34:06 ]
+Jusair has withdrawn 200 amount. Their balance is 1820. [ 30/10/2023  ;  20:34:20 ]
+Munaf has withdrawn 100 amount. Their balance is 9866. [ 31/10/2023  ;  13:06:38 ]
+Nabhaan has withdrawn 100 amount. Their balance is 900900. [ 28/02/2024  ;  23:53:36 ]
+Nabhaan has deposited 100 amount. Their balance is 901000. [ 29/02/2024  ;  00:50:52 ]
