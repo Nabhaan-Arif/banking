@@ -1,0 +1,6 @@
+-Added transfer option.
+-Added check balance option.
+-Changed the Bank_User_Details file from a .py file to a .txt file and made some minor changes to the way the data is stored.
+-Entering your name to login does not work anymore. Every person has their unique bank ID which needs to be typed in. There can be multiple people with the same name now.
+
+-In the ADMIN-ONLY file, moved the options "remove a user" and "edit a user" to a single option named "search for a user". You can now search for a user by typing in a few of their letters incase you forget their bank ID.
