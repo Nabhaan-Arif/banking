@@ -1,0 +1,10 @@
+
+john has deposited 100 amount. Their balance is 10100. [  TIME : ??:??  ]
+ethan has withdrawn 100 amount. Their balance is 14900. [  TIME : ??:??  ]
+ethan has deposited 100 amount. Their balance is 15000. [  TIME : ??:??  ]
+john has withdrawn 100 amount. Their balance is 9900. [  TIME : ??:??  ]
+John has withdrawn 1000 amount. Their balance is 9000. [  TIME : ??:??  ]
+Ethan has deposited 10000 amount. Their balance is 25000. [  TIME : ??:??  ]
+Nabhaan has withdrawn 1000 amount. Their balance is 899000. [  TIME : ??:??  ]
+Nabhaan has withdrawn 10 amount. Their balance is 899990. [  TIME : ??:??  ]
+Arman has deposited 1000 amount. Their balance is 1100. [  TIME : ??:??  ]

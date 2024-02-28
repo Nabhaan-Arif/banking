@@ -1,0 +1,8 @@
+Major Changes:
+- Moved person details into new file and left only the main code for running the bank in the original file.
+- Added a new python ADMIN ONLY file if needed to add or remove a user or to view all user details.
+- Added backup folder.
+
+Minor Changes:
+- Capitalised first letter of every name and made sure that the program was case insensitive when user is inputting their name.
+- User can now type just "w" or "d" instead of "withdraw" or "deposit".
