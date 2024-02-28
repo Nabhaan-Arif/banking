@@ -1,0 +1,3 @@
+john has deposited 1000 amount. Their balance is 11000. [  TIME : ??:??  ]
+mark has withdrawn 400 amount. Their balance is 19600. [  TIME : ??:??  ]
+ethan has withdrawn 100000 amount. Their balance is -85000. [  TIME : ??:??  ]
