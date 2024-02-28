@@ -1,0 +1,2 @@
+-Added GUI for the entire user side of the program.
+-Organised every file except for the user and admin only .py files into a seperate folder.
