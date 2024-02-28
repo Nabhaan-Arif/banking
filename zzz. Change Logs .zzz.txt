@@ -1,0 +1,4 @@
+- Added welcome message at the beginning.
+- Fixed withdrawing more amount than how much is available in the account. The balance will no longer go into the negatives.
+- Fixed being able to use negative numbers while withdrawing/depositing.
+- Added "transaction cancelled" message if wrong input has been given after typing in the correct username and pin.
