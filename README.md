@@ -21,12 +21,11 @@ The README was added later for documentation purposes.
 - Graphical user interface (latest version)
 
 
-## Project Versions
-| Version   | Date   | Description |
-
+| Version | Date | Description |
+|---|---|---|
 | 1.0 | 22 May 2023 | Initial version |
 | 1.1 | 6 June 2023 | Subsequent development |
-| 2.0 | 11 June 2023 | Additional functionality and changelog |
+| 2.0 | 11 June 2023 | Additional functionality |
 | 2.1 | 30 June 2023 | Further development |
 | 3.0 | 23 November 2023 | Further development |
 | 4.0 | 28 February 2024 | GUI version |
