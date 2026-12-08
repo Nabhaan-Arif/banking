@@ -30,7 +30,16 @@ This is a Python based banking system developed as a personal programming projec
 
 Each version is preserved in its respective Git branch.
 
+## Running the Application
+1. Install Python 3 on your computer.
+2. Ensure that the Data directory is present alongside Main.py.
+3. Open the IDLE. Go to File -> Open...
+4. Find and open the Main.py file.
+5. Select Run → Run Module or press F5.
 
-## Note
+**Note:** The application uses relative file paths to access its data files. Running it from a different working directory may cause file-not-found errors. Python IDLE is the recommended way to run the original version without modifying its code. 
+
+
+## Disclaimer
 This is an educational banking simulation and is not intended for real financial transactions.
 
