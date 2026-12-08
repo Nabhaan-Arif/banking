@@ -3,14 +3,11 @@ This is a Python based banking system developed as a personal programming projec
 
 
 ## About the Project
-This project was originally developed by me in May 2023, as a way to learn and apply python programming concepts.
-
-It is a basic banking system which operates through a command-line interface. Over several iterations, I expanded the functionality and eventually developed a graphical user interface (GUI) by using the python tkinter modoule.
-
-The repository preserves the different versions of the project in separate Git branches, reflecting its development between May 2023 and February 2024.
-
-The README was added later for documentation purposes.
-
+- This project was originally developed by me in May 2023, as a way to learn and apply python programming concepts.
+- It is a basic banking system which operates through a command-line interface. Over several iterations, I expanded the functionality and eventually developed a graphical user interface (GUI) by using the python tkinter modoule.
+- The repository preserves the different versions of the project in separate Git branches, reflecting its development between May 2023 and February 2024.
+- The README was added later for documentation purposes.
+- PS. I coded this during the pre-ChatGPT era, using only google to learn. On top of that, I only used the default python IDLE, instead of relying on development tools or software like VS code.
 
 ## Features
 - Multiple bank accounts
@@ -20,6 +17,7 @@ The README was added later for documentation purposes.
 - Transaction logging
 - Graphical user interface (latest version)
 
+## Versions
 
 | Version | Date | Description |
 |---|---|---|
